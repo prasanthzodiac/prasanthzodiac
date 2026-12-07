@@ -46,10 +46,10 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         CURRENT STREAK
       </text>
-      <g class="counter"><text x="216.0" y="138" text-anchor="middle" fill="#39d353" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">20 days</text></g>
+      <g class="counter"><text x="216.0" y="138" text-anchor="middle" fill="#39d353" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">21 days</text></g>
       <text x="216.0" y="178" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-        Nov 16 – Dec 5
+        Nov 16 – Dec 6
       </text>
     </g>
     <g class="tile" style="animation-delay:0.15s">
@@ -59,10 +59,10 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         LONGEST STREAK
       </text>
-      <g class="counter"><text x="624.0" y="138" text-anchor="middle" fill="#58a6ff" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">20 days</text></g>
+      <g class="counter"><text x="624.0" y="138" text-anchor="middle" fill="#58a6ff" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">21 days</text></g>
       <text x="624.0" y="178" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-        Nov 16 – Dec 5
+        Nov 16 – Dec 6
       </text>
     </g>
     <g class="tile" style="animation-delay:0.3s">
@@ -85,10 +85,10 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         TOTAL CONTRIBUTIONS
       </text>
-      <g class="counter"><text x="624.0" y="299" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">147</text></g>
+      <g class="counter"><text x="624.0" y="299" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">149</text></g>
       <text x="624.0" y="339" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-        across past 365 days
+        across past 366 days
       </text>
     </g>
     <g class="tile" style="animation-delay:0.6s">
@@ -98,10 +98,10 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         ACTIVE DAYS
       </text>
-      <g class="counter"><text x="216.0" y="460" text-anchor="middle" fill="#39d353" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">37 / 365</text></g>
+      <g class="counter"><text x="216.0" y="460" text-anchor="middle" fill="#39d353" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">38 / 366</text></g>
       <text x="216.0" y="500" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-        10.1% of year
+        10.4% of year
       </text>
     </g>
     <g class="tile" style="animation-delay:0.75s">
@@ -111,7 +111,7 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         AVG / ACTIVE DAY
       </text>
-      <g class="counter"><text x="624.0" y="460" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">4.0</text></g>
+      <g class="counter"><text x="624.0" y="460" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">3.9</text></g>
       <text x="624.0" y="500" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         contributions
@@ -235,10 +235,10 @@
       </text>
     </g>
     <g class="bar-col">
-      <rect class="bar" x="762.5" y="806.9692307692308" width="57.5" height="27.03076923076923" rx="4"
+      <rect class="bar" x="762.5" y="799.2461538461539" width="57.5" height="34.753846153846155" rx="4"
             fill="#26a641" style="animation-delay:1.96s;transform-origin:791.25px 834px"/>
-      <text x="791.25" y="800.9692307692308" text-anchor="middle" fill="#7d8590"
-            font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">7</text>
+      <text x="791.25" y="793.2461538461539" text-anchor="middle" fill="#7d8590"
+            font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">9</text>
       <text x="791.25" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         Dec
