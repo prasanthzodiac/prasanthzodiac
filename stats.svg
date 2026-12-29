@@ -46,10 +46,10 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         CURRENT STREAK
       </text>
-      <g class="counter"><text x="216.0" y="138" text-anchor="middle" fill="#39d353" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">42 days</text></g>
+      <g class="counter"><text x="216.0" y="138" text-anchor="middle" fill="#39d353" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">43 days</text></g>
       <text x="216.0" y="178" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-        Nov 16 – Dec 27
+        Nov 16 – Dec 28
       </text>
     </g>
     <g class="tile" style="animation-delay:0.15s">
@@ -59,10 +59,10 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         LONGEST STREAK
       </text>
-      <g class="counter"><text x="624.0" y="138" text-anchor="middle" fill="#58a6ff" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">42 days</text></g>
+      <g class="counter"><text x="624.0" y="138" text-anchor="middle" fill="#58a6ff" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">43 days</text></g>
       <text x="624.0" y="178" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-        Nov 16 – Dec 27
+        Nov 16 – Dec 28
       </text>
     </g>
     <g class="tile" style="animation-delay:0.3s">
@@ -85,10 +85,10 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         TOTAL CONTRIBUTIONS
       </text>
-      <g class="counter"><text x="624.0" y="299" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">211</text></g>
+      <g class="counter"><text x="624.0" y="299" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">212</text></g>
       <text x="624.0" y="339" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-        across past 366 days
+        across past 367 days
       </text>
     </g>
     <g class="tile" style="animation-delay:0.6s">
@@ -98,10 +98,10 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         ACTIVE DAYS
       </text>
-      <g class="counter"><text x="216.0" y="460" text-anchor="middle" fill="#39d353" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">59 / 366</text></g>
+      <g class="counter"><text x="216.0" y="460" text-anchor="middle" fill="#39d353" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">60 / 367</text></g>
       <text x="216.0" y="500" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-        16.1% of year
+        16.3% of year
       </text>
     </g>
     <g class="tile" style="animation-delay:0.75s">
@@ -111,7 +111,7 @@
             letter-spacing="0.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         AVG / ACTIVE DAY
       </text>
-      <g class="counter"><text x="624.0" y="460" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">3.6</text></g>
+      <g class="counter"><text x="624.0" y="460" text-anchor="middle" fill="#e6edf3" font-size="42" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">3.5</text></g>
       <text x="624.0" y="500" text-anchor="middle" fill="#7d8590" font-size="12"
             font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         contributions
@@ -145,9 +145,9 @@
       </text>
     </g>
     <g class="bar-col">
-      <rect class="bar" x="155.0" y="826.9295774647887" width="57.5" height="7.070422535211268" rx="4"
+      <rect class="bar" x="155.0" y="827.0277777777778" width="57.5" height="6.972222222222221" rx="4"
             fill="#26a641" style="animation-delay:1.42s;transform-origin:183.75px 834px"/>
-      <text x="183.75" y="820.9295774647887" text-anchor="middle" fill="#7d8590"
+      <text x="183.75" y="821.0277777777778" text-anchor="middle" fill="#7d8590"
             font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">2</text>
       <text x="183.75" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -165,9 +165,9 @@
       </text>
     </g>
     <g class="bar-col">
-      <rect class="bar" x="290.0" y="720.8732394366198" width="57.5" height="113.12676056338029" rx="4"
+      <rect class="bar" x="290.0" y="722.4444444444445" width="57.5" height="111.55555555555554" rx="4"
             fill="#26a641" style="animation-delay:1.54s;transform-origin:318.75px 834px"/>
-      <text x="318.75" y="714.8732394366198" text-anchor="middle" fill="#7d8590"
+      <text x="318.75" y="716.4444444444445" text-anchor="middle" fill="#7d8590"
             font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">32</text>
       <text x="318.75" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -175,9 +175,9 @@
       </text>
     </g>
     <g class="bar-col">
-      <rect class="bar" x="357.5" y="777.4366197183099" width="57.5" height="56.563380281690144" rx="4"
+      <rect class="bar" x="357.5" y="778.2222222222222" width="57.5" height="55.77777777777777" rx="4"
             fill="#26a641" style="animation-delay:1.6s;transform-origin:386.25px 834px"/>
-      <text x="386.25" y="771.4366197183099" text-anchor="middle" fill="#7d8590"
+      <text x="386.25" y="772.2222222222222" text-anchor="middle" fill="#7d8590"
             font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">16</text>
       <text x="386.25" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -185,9 +185,9 @@
       </text>
     </g>
     <g class="bar-col">
-      <rect class="bar" x="425.0" y="816.3239436619718" width="57.5" height="17.676056338028168" rx="4"
+      <rect class="bar" x="425.0" y="816.5694444444445" width="57.5" height="17.430555555555557" rx="4"
             fill="#26a641" style="animation-delay:1.66s;transform-origin:453.75px 834px"/>
-      <text x="453.75" y="810.3239436619718" text-anchor="middle" fill="#7d8590"
+      <text x="453.75" y="810.5694444444445" text-anchor="middle" fill="#7d8590"
             font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">5</text>
       <text x="453.75" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -205,9 +205,9 @@
       </text>
     </g>
     <g class="bar-col">
-      <rect class="bar" x="560.0" y="773.9014084507043" width="57.5" height="60.09859154929577" rx="4"
+      <rect class="bar" x="560.0" y="774.7361111111111" width="57.5" height="59.263888888888886" rx="4"
             fill="#26a641" style="animation-delay:1.78s;transform-origin:588.75px 834px"/>
-      <text x="588.75" y="767.9014084507043" text-anchor="middle" fill="#7d8590"
+      <text x="588.75" y="768.7361111111111" text-anchor="middle" fill="#7d8590"
             font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">17</text>
       <text x="588.75" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -215,9 +215,9 @@
       </text>
     </g>
     <g class="bar-col">
-      <rect class="bar" x="627.5" y="823.3943661971831" width="57.5" height="10.605633802816902" rx="4"
+      <rect class="bar" x="627.5" y="823.5416666666666" width="57.5" height="10.458333333333332" rx="4"
             fill="#26a641" style="animation-delay:1.84s;transform-origin:656.25px 834px"/>
-      <text x="656.25" y="817.3943661971831" text-anchor="middle" fill="#7d8590"
+      <text x="656.25" y="817.5416666666666" text-anchor="middle" fill="#7d8590"
             font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">3</text>
       <text x="656.25" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -225,9 +225,9 @@
       </text>
     </g>
     <g class="bar-col">
-      <rect class="bar" x="695.0" y="604.2112676056338" width="57.5" height="229.7887323943662" rx="4"
+      <rect class="bar" x="695.0" y="607.4027777777778" width="57.5" height="226.59722222222223" rx="4"
             fill="#26a641" style="animation-delay:1.9s;transform-origin:723.75px 834px"/>
-      <text x="723.75" y="598.2112676056338" text-anchor="middle" fill="#7d8590"
+      <text x="723.75" y="601.4027777777778" text-anchor="middle" fill="#7d8590"
             font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">65</text>
       <text x="723.75" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
@@ -238,7 +238,7 @@
       <rect class="bar" x="762.5" y="583.0" width="57.5" height="251.0" rx="4"
             fill="#26a641" style="animation-delay:1.96s;transform-origin:791.25px 834px"/>
       <text x="791.25" y="577.0" text-anchor="middle" fill="#7d8590"
-            font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">71</text>
+            font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">72</text>
       <text x="791.25" y="852" text-anchor="middle"
             fill="#7d8590" font-size="12" font-weight="500" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
         Dec
